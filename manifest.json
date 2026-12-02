@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "status": "alert",
   "anomalies": [
     {
@@ -28,19 +28,11 @@
     },
     {
       "type": "sharp_surge",
-      "stock": "����ϡ��",
-      "code": "sh600111",
-      "value": 10.01,
-      "level": "alert",
-      "message": "����ϡ�� 单日涨幅 +10.01%，超过 5% 阈值"
-    },
-    {
-      "type": "sharp_surge",
       "stock": "ʢ����Դ",
       "code": "sh600392",
-      "value": 10.0,
+      "value": 5.29,
       "level": "alert",
-      "message": "ʢ����Դ 单日涨幅 +10.00%，超过 5% 阈值"
+      "message": "ʢ����Դ 单日涨幅 +5.29%，超过 5% 阈值"
     }
   ],
   "missing_stocks": [
@@ -65,6 +57,6 @@
     "missing": 3,
     "failed": 0
   },
-  "generated_at": "2026-12-01T20:37:09+08:00",
+  "generated_at": "2026-12-03T02:49:08+08:00",
   "detector_version": "1.0"
 }
