@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "collector": "LIVS-Stock-WorkBuddy/2.1",
-  "generated_at": "2026-12-04T19:49:52+08:00",
+  "generated_at": "2026-12-07T12:53:08+08:00",
   "data_quality": {
     "overall": "partial",
     "sources": {
@@ -44,7 +44,7 @@
       "change_pct": null
     },
     "usd_cny_offshore": null,
-    "vix": 18.46
+    "vix": 21.67
   },
   "capital_flow": {
     "northbound": {
@@ -57,7 +57,7 @@
   "market_sentiment": {
     "limit_up_count": null,
     "limit_down_count": null,
-    "total_turnover_billion": 20232.6,
+    "total_turnover_billion": 9627.8,
     "turnover_change_pct": null,
     "advance_count": null,
     "decline_count": null
@@ -73,192 +73,192 @@
   "commodities": {
     "wti_crude": {
       "price": null,
-      "change_pct": 84.58
+      "change_pct": 84.45
     },
     "gold": {
       "price": null,
-      "change_pct": 3778.7
+      "change_pct": 3847.8
     },
     "copper": {
       "price": null,
-      "change_pct": 570.05
+      "change_pct": 570.85
     }
   },
   "eod_quotes": {
     "indices": {
       "上证指数": {
-        "close": 3618.69,
-        "change_pct": -1.24
+        "close": 3601.98,
+        "change_pct": -0.46
       },
       "深证成指": {
-        "close": 10701.06,
-        "change_pct": -3.03
+        "close": 10644.95,
+        "change_pct": -0.52
       },
       "创业板指": {
-        "close": 2354.09,
-        "change_pct": -4.48
+        "close": 2318.08,
+        "change_pct": -1.53
       },
       "沪深300": {
-        "close": 4005.79,
-        "change_pct": -1.33
+        "close": 3992.07,
+        "change_pct": -0.34
       }
     },
     "watchlist": [
       {
         "code": "601398",
         "name": "��������",
-        "close": 9.16,
-        "change_pct": 0.88
+        "close": 9.03,
+        "change_pct": -1.42
       },
       {
         "code": "601288",
         "name": "ũҵ����",
-        "close": 7.76,
-        "change_pct": 1.7
+        "close": 7.63,
+        "change_pct": -1.68
       },
       {
         "code": "600036",
         "name": "��������",
-        "close": 42.18,
-        "change_pct": 0.31
+        "close": 42.15,
+        "change_pct": -0.07
       },
       {
         "code": "002142",
         "name": "��������",
-        "close": 35.11,
-        "change_pct": 1.3
+        "close": 35.56,
+        "change_pct": 1.28
       },
       {
         "code": "600111",
         "name": "����ϡ��",
-        "close": 33.7,
-        "change_pct": -3.16
+        "close": 33.51,
+        "change_pct": -0.56
       },
       {
         "code": "600392",
         "name": "ʢ����Դ",
-        "close": 14.6,
-        "change_pct": -6.11
+        "close": 14.43,
+        "change_pct": -1.16
       },
       {
         "code": "000960",
         "name": "��ҵ�ɷ�",
-        "close": 20.59,
-        "change_pct": -7.71
+        "close": 20.83,
+        "change_pct": 1.17
       },
       {
         "code": "002155",
         "name": "���ϻƽ�",
-        "close": 17.25,
-        "change_pct": -4.17
+        "close": 17.58,
+        "change_pct": 1.91
       },
       {
         "code": "601212",
         "name": "������ɫ",
-        "close": 4.35,
-        "change_pct": -6.45
+        "close": 4.38,
+        "change_pct": 0.69
       },
       {
         "code": "601958",
         "name": "����ɷ�",
-        "close": 15.52,
-        "change_pct": -4.32
+        "close": 15.63,
+        "change_pct": 0.71
       },
       {
         "code": "000725",
         "name": "��������",
-        "close": 4.3,
-        "change_pct": -5.08
+        "close": 4.29,
+        "change_pct": -0.23
       },
       {
         "code": "600875",
         "name": "��������",
-        "close": 20.05,
-        "change_pct": -3.56
+        "close": 19.91,
+        "change_pct": -0.7
       },
       {
         "code": "600019",
         "name": "���ֹɷ�",
-        "close": 6.09,
+        "close": 6.11,
         "change_pct": 0.33
       },
       {
         "code": "600893",
         "name": "��������",
-        "close": 33.52,
-        "change_pct": -1.03
+        "close": 32.17,
+        "change_pct": -4.03
       },
       {
         "code": "000858",
         "name": "�� �� Һ",
-        "close": 74.46,
-        "change_pct": 0.55
+        "close": 75.92,
+        "change_pct": 1.96
       },
       {
         "code": "600519",
         "name": "����ę́",
-        "close": 1513.0,
-        "change_pct": 1.89
+        "close": 1521.0,
+        "change_pct": 0.53
       },
       {
         "code": "601012",
         "name": "¡������",
-        "close": 10.76,
-        "change_pct": -1.37
+        "close": 10.73,
+        "change_pct": -0.28
       },
       {
         "code": "601899",
         "name": "�Ͻ��ҵ",
-        "close": 24.05,
-        "change_pct": -2.63
+        "close": 24.35,
+        "change_pct": 1.25
       },
       {
         "code": "603799",
         "name": "������ҵ",
-        "close": 32.9,
-        "change_pct": -3.21
+        "close": 32.44,
+        "change_pct": -1.4
       },
       {
         "code": "601088",
         "name": "�й���",
-        "close": 49.66,
-        "change_pct": 0.26
+        "close": 49.57,
+        "change_pct": -0.18
       },
       {
         "code": "510300",
         "name": "����300ETF��̩����",
-        "close": 4.08,
-        "change_pct": -1.19
+        "close": 4.068,
+        "change_pct": -0.29
       },
       {
         "code": "510500",
         "name": "��֤500ETF�Ϸ�",
-        "close": 6.445,
-        "change_pct": -2.92
+        "close": 6.438,
+        "change_pct": -0.11
       },
       {
         "code": "159915",
         "name": "��ҵ��ETF�׷���",
-        "close": 2.37,
-        "change_pct": -4.4
+        "close": 2.336,
+        "change_pct": -1.43
       },
       {
         "code": "562500",
         "name": "������ETF����",
-        "close": 0.838,
-        "change_pct": -3.12
+        "close": 0.827,
+        "change_pct": -1.31
       },
       {
         "code": "518880",
         "name": "�ƽ�ETF����",
-        "close": 7.428,
-        "change_pct": -0.95
+        "close": 7.678,
+        "change_pct": 3.37
       },
       {
         "code": "512480",
         "name": "�뵼��ETF������",
-        "close": 0.821,
-        "change_pct": -2.38
+        "close": 0.815,
+        "change_pct": -0.73
       }
     ]
   }
