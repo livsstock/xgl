@@ -1,0 +1,265 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-07",
+  "collector": "LIVS-Stock-WorkBuddy/2.1",
+  "generated_at": "2026-12-08T16:49:42+08:00",
+  "data_quality": {
+    "overall": "partial",
+    "sources": {
+      "tencent_quotes": "ok",
+      "sina_fx_futures": "ok",
+      "cboe_vix": "ok",
+      "a50_futures": "failed",
+      "usd_cny": "failed",
+      "ths_margin": "failed",
+      "sina_sectors": "failed",
+      "kline_data": "ok"
+    }
+  },
+  "data_notes": [
+    "自动采集：腾讯财经+新浪+同花顺+CBOE公开接口",
+    "北向资金：东财2024/8起停披，填null",
+    "v2.1: 新增个股技术指标计算"
+  ],
+  "macro": {
+    "us_market": {
+      "djia": {
+        "close": null,
+        "change_pct": null
+      },
+      "sp500": {
+        "close": null,
+        "change_pct": null
+      },
+      "nasdaq": {
+        "close": null,
+        "change_pct": null
+      },
+      "china_golden_dragon": {
+        "close": null,
+        "change_pct": null
+      }
+    },
+    "a50_futures": {
+      "change_pct": null
+    },
+    "usd_cny_offshore": null,
+    "vix": 23.26
+  },
+  "capital_flow": {
+    "northbound": {
+      "net_inflow_yesterday": null,
+      "net_inflow_5d_cum": null,
+      "top_add": []
+    },
+    "margin_balance_change": null
+  },
+  "market_sentiment": {
+    "limit_up_count": null,
+    "limit_down_count": null,
+    "total_turnover_billion": 15577.4,
+    "turnover_change_pct": null,
+    "advance_count": null,
+    "decline_count": null
+  },
+  "sector": {
+    "top5": [],
+    "bottom5": [],
+    "hot_topics": []
+  },
+  "watchlist_news": [],
+  "policy": [],
+  "breaking_news": [],
+  "commodities": {
+    "wti_crude": {
+      "price": null,
+      "change_pct": 82.39
+    },
+    "gold": {
+      "price": null,
+      "change_pct": 3820.9
+    },
+    "copper": {
+      "price": null,
+      "change_pct": 566.1
+    }
+  },
+  "eod_quotes": {
+    "indices": {
+      "上证指数": {
+        "close": 3639.59,
+        "change_pct": 1.08
+      },
+      "深证成指": {
+        "close": 10768.18,
+        "change_pct": 1.59
+      },
+      "创业板指": {
+        "close": 2335.84,
+        "change_pct": 1.51
+      },
+      "沪深300": {
+        "close": 4013.84,
+        "change_pct": 0.49
+      }
+    },
+    "watchlist": [
+      {
+        "code": "601398",
+        "name": "��������",
+        "close": 8.9,
+        "change_pct": -1.66
+      },
+      {
+        "code": "601288",
+        "name": "ũҵ����",
+        "close": 7.47,
+        "change_pct": -2.35
+      },
+      {
+        "code": "600036",
+        "name": "��������",
+        "close": 42.27,
+        "change_pct": -0.4
+      },
+      {
+        "code": "002142",
+        "name": "��������",
+        "close": 35.41,
+        "change_pct": -1.09
+      },
+      {
+        "code": "600111",
+        "name": "����ϡ��",
+        "close": 33.83,
+        "change_pct": 1.62
+      },
+      {
+        "code": "600392",
+        "name": "ʢ����Դ",
+        "close": 14.69,
+        "change_pct": 4.11
+      },
+      {
+        "code": "000960",
+        "name": "��ҵ�ɷ�",
+        "close": 21.84,
+        "change_pct": 6.02
+      },
+      {
+        "code": "002155",
+        "name": "���ϻƽ�",
+        "close": 18.61,
+        "change_pct": 6.53
+      },
+      {
+        "code": "601212",
+        "name": "������ɫ",
+        "close": 4.61,
+        "change_pct": 6.47
+      },
+      {
+        "code": "601958",
+        "name": "����ɷ�",
+        "close": 16.28,
+        "change_pct": 4.76
+      },
+      {
+        "code": "000725",
+        "name": "��������",
+        "close": 4.43,
+        "change_pct": 2.78
+      },
+      {
+        "code": "600875",
+        "name": "��������",
+        "close": 20.5,
+        "change_pct": 2.96
+      },
+      {
+        "code": "600019",
+        "name": "���ֹɷ�",
+        "close": 6.08,
+        "change_pct": -0.98
+      },
+      {
+        "code": "600893",
+        "name": "��������",
+        "close": 33.93,
+        "change_pct": 5.87
+      },
+      {
+        "code": "000858",
+        "name": "�� �� Һ",
+        "close": 76.59,
+        "change_pct": -0.33
+      },
+      {
+        "code": "600519",
+        "name": "����ę́",
+        "close": 1502.0,
+        "change_pct": -2.01
+      },
+      {
+        "code": "601012",
+        "name": "¡������",
+        "close": 10.82,
+        "change_pct": 0.56
+      },
+      {
+        "code": "601899",
+        "name": "�Ͻ��ҵ",
+        "close": 24.85,
+        "change_pct": 2.05
+      },
+      {
+        "code": "603799",
+        "name": "������ҵ",
+        "close": 33.49,
+        "change_pct": 3.72
+      },
+      {
+        "code": "601088",
+        "name": "�й���",
+        "close": 49.5,
+        "change_pct": -0.8
+      },
+      {
+        "code": "510300",
+        "name": "����300ETF��̩����",
+        "close": 4.088,
+        "change_pct": 0.62
+      },
+      {
+        "code": "510500",
+        "name": "��֤500ETF�Ϸ�",
+        "close": 6.559,
+        "change_pct": 2.76
+      },
+      {
+        "code": "159915",
+        "name": "��ҵ��ETF�׷���",
+        "close": 2.35,
+        "change_pct": 1.29
+      },
+      {
+        "code": "562500",
+        "name": "������ETF����",
+        "close": 0.849,
+        "change_pct": 3.79
+      },
+      {
+        "code": "518880",
+        "name": "�ƽ�ETF����",
+        "close": 7.72,
+        "change_pct": 0.74
+      },
+      {
+        "code": "512480",
+        "name": "�뵼��ETF������",
+        "close": 0.825,
+        "change_pct": 3.25
+      }
+    ]
+  }
+}
