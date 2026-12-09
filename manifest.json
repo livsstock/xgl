@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "alert",
   "anomalies": [
     {
@@ -25,38 +25,6 @@
       "value": null,
       "level": "alert",
       "message": "半导体ETF(sh512480) 数据缺失，采集未覆盖"
-    },
-    {
-      "type": "sharp_surge",
-      "stock": "��ҵ�ɷ�",
-      "code": "sz000960",
-      "value": 6.02,
-      "level": "alert",
-      "message": "��ҵ�ɷ� 单日涨幅 +6.02%，超过 5% 阈值"
-    },
-    {
-      "type": "sharp_surge",
-      "stock": "���ϻƽ�",
-      "code": "sz002155",
-      "value": 6.53,
-      "level": "alert",
-      "message": "���ϻƽ� 单日涨幅 +6.53%，超过 5% 阈值"
-    },
-    {
-      "type": "sharp_surge",
-      "stock": "������ɫ",
-      "code": "sh601212",
-      "value": 6.47,
-      "level": "alert",
-      "message": "������ɫ 单日涨幅 +6.47%，超过 5% 阈值"
-    },
-    {
-      "type": "sharp_surge",
-      "stock": "��������",
-      "code": "sh600893",
-      "value": 5.87,
-      "level": "alert",
-      "message": "�������� 单日涨幅 +5.87%，超过 5% 阈值"
     }
   ],
   "missing_stocks": [
@@ -81,6 +49,6 @@
     "missing": 3,
     "failed": 0
   },
-  "generated_at": "2026-12-08T16:49:42+08:00",
+  "generated_at": "2026-12-09T16:13:46+08:00",
   "detector_version": "1.0"
 }
