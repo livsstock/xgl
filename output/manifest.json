@@ -2,25 +2,6 @@
   "schema_version": "2.0",
   "entries": [
     {
-      "date": "2026-10-27",
-      "filename": "output/daily-finance-2026-10-27.json",
-      "raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/daily-finance-2026-10-27.json",
-      "quality": "partial",
-      "updated_at": "2026-10-28T10:47:05+08:00",
-      "sources": {
-        "tencent_quotes": "ok",
-        "sina_fx_futures": "ok",
-        "cboe_vix": "ok",
-        "a50_futures": "failed",
-        "usd_cny": "failed",
-        "ths_margin": "failed",
-        "sina_sectors": "failed",
-        "kline_data": "ok"
-      },
-      "stock_data_filename": "stock_data_20261027.json",
-      "stock_data_raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/stock_data_20261027.json"
-    },
-    {
       "date": "2026-10-28",
       "filename": "output/daily-finance-2026-10-28.json",
       "raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/daily-finance-2026-10-28.json",
@@ -570,8 +551,27 @@
       },
       "stock_data_filename": "stock_data_20261208.json",
       "stock_data_raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/stock_data_20261208.json"
+    },
+    {
+      "date": "2026-12-09",
+      "filename": "output/daily-finance-2026-12-09.json",
+      "raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/daily-finance-2026-12-09.json",
+      "quality": "partial",
+      "updated_at": "2026-12-10T19:47:07+08:00",
+      "sources": {
+        "tencent_quotes": "ok",
+        "sina_fx_futures": "ok",
+        "cboe_vix": "ok",
+        "a50_futures": "failed",
+        "usd_cny": "failed",
+        "ths_margin": "failed",
+        "sina_sectors": "failed",
+        "kline_data": "ok"
+      },
+      "stock_data_filename": "stock_data_20261209.json",
+      "stock_data_raw_url": "https://raw.githubusercontent.com/livsstock/xgl/data/daily/output/stock_data_20261209.json"
     }
   ],
-  "latest_date": "2026-12-08",
-  "latest_file": "output/daily-finance-2026-12-08.json"
+  "latest_date": "2026-12-09",
+  "latest_file": "output/daily-finance-2026-12-09.json"
 }
