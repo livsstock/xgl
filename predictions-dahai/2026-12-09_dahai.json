@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-09",
+  "predict_date": "2026-12-10",
+  "data_basis": "2026-12-09收盘数据",
+  "type": "T+1_evening",
+  "model_version": "v1.2-kuramoto",
+  "generated_at": "2026-12-10 08:33:29",
+  "market_outlook": {
+    "direction": "偏空",
+    "confidence": 61,
+    "ts_level": 6,
+    "ts_label": "6档·强空",
+    "ts_position": 10,
+    "ts_value": -0.91
+  },
+  "index_summary": {
+    "close": 3635.07,
+    "change_percent": -0.12,
+    "ten_day_change": 0
+  },
+  "predictions": [
+    {
+      "name": "北方稀土",
+      "code": "sh600111",
+      "close": 34.09,
+      "change_pct": 0.77,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "跌",
+        "confidence": 59,
+        "target": 33.69
+      },
+      "t3": {
+        "direction": "跌",
+        "confidence": 49,
+        "target": 33.25
+      },
+      "action": "回避",
+      "reason": "跌势中反弹-0.1",
+      "trend_context": "跌势",
+      "sector": "稀土"
+    },
+    {
+      "name": "华能水电",
+      "code": "sh600025",
+      "close": 11.63,
+      "change_pct": 0.0,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "平",
+        "confidence": 49,
+        "target": 11.63
+      },
+      "t3": {
+        "direction": "平",
+        "confidence": 39,
+        "target": 11.4
+      },
+      "action": "观望",
+      "reason": "因子信号中性",
+      "trend_context": "横盘",
+      "sector": "水电"
+    },
+    {
+      "name": "黄金ETF华安",
+      "code": "sh518880",
+      "close": 7.655,
+      "change_pct": -0.84,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "跌",
+        "confidence": 56,
+        "target": 7.57
+      },
+      "t3": {
+        "direction": "跌",
+        "confidence": 47,
+        "target": 7.48
+      },
+      "action": "回避",
+      "reason": "因子信号中性",
+      "trend_context": "跌势",
+      "sector": "黄金"
+    },
+    {
+      "name": "金钼股份",
+      "code": "sh601958",
+      "close": 16.07,
+      "change_pct": -1.29,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "跌",
+        "confidence": 58,
+        "target": 15.88
+      },
+      "t3": {
+        "direction": "跌",
+        "confidence": 48,
+        "target": 15.68
+      },
+      "action": "回避",
+      "reason": "因子信号中性",
+      "trend_context": "跌势",
+      "sector": "有色金属"
+    },
+    {
+      "name": "建设银行",
+      "code": "sh601939",
+      "close": 11.85,
+      "change_pct": -1.58,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "跌",
+        "confidence": 54,
+        "target": 11.72
+      },
+      "t3": {
+        "direction": "平",
+        "confidence": 38,
+        "target": 11.61
+      },
+      "action": "观望",
+      "reason": "因子信号中性",
+      "trend_context": "横盘",
+      "sector": "银行"
+    },
+    {
+      "name": "润建股份",
+      "code": "sz002929",
+      "close": 49.57,
+      "change_pct": -2.84,
+      "ten_day_chg": 0,
+      "t1": {
+        "direction": "跌",
+        "confidence": 54,
+        "target": 49.03
+      },
+      "t3": {
+        "direction": "平",
+        "confidence": 38,
+        "target": 48.58
+      },
+      "action": "观望",
+      "reason": "因子信号中性",
+      "trend_context": "横盘",
+      "sector": "通信服务"
+    }
+  ]
+}
