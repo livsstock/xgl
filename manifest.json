@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "alert",
   "anomalies": [
     {
@@ -25,6 +25,14 @@
       "value": null,
       "level": "alert",
       "message": "半导体ETF(sh512480) 数据缺失，采集未覆盖"
+    },
+    {
+      "type": "sharp_surge",
+      "stock": "ʢ����Դ",
+      "code": "sh600392",
+      "value": 9.98,
+      "level": "alert",
+      "message": "ʢ����Դ 单日涨幅 +9.98%，超过 5% 阈值"
     }
   ],
   "missing_stocks": [
@@ -49,6 +57,6 @@
     "missing": 3,
     "failed": 0
   },
-  "generated_at": "2026-12-24T11:53:18+08:00",
+  "generated_at": "2026-12-25T11:38:32+08:00",
   "detector_version": "1.0"
 }
